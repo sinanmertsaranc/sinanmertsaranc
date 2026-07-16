@@ -49,7 +49,7 @@ Profilimde görebileceğiniz projelerimde genellikle şu teknolojileri kullanıy
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=sinanmertsaranc&show_icons=true&theme=radical" alt="Sinan's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_KULLANICI_ADIN&layout=compact&theme=radical" alt="Top Langs" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sinanmertsaranc&layout=compact&theme=radical" alt="Top Langs" height="150" />
 </p>
 
 ---
