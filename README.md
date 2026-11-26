@@ -1,6 +1,6 @@
 # Selamlar, ben Sinan Mert Saranç! 👋
 
-Ankara'da yaşayan, **Türk Hava Kurumu Üniversitesi Yazılım Mühendisliği** 2. sınıf öğrencisiyim. Kendimi sürekli geliştirmeye, yeni teknolojiler öğrenmeye ve yaratıcı projeler üretmeye odakladım.
+Ankara'da yaşayan, **Türk Hava Kurumu Üniversitesi Yazılım Mühendisliği** 2. sınıf öğrencisiyim. Kendimi sürekli geliştirmeye, yeni teknolojiler öğrenmeye ve yaratıcı projeler üretmeye çalışıyorum.
 
 ---
 
