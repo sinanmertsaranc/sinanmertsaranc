@@ -58,7 +58,7 @@ Profilimde görebileceğiniz projelerimde genellikle şu teknolojileri kullanıy
 
 Projelerim hakkında konuşmak, iş birliği yapmak veya sadece selam vermek isterseniz bana buralardan ulaşabilirsiniz:
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sinan-mert-saranç-a162671ba)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sinan-mert-saranc)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sinanmertsaranc@gmail.com)
 
 ---
